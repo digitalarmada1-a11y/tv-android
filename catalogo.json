@@ -1524,19 +1524,5 @@
         "type": "dash",
         "createdAt": "2026-12-23T01:44:22.996Z",
         "updatedAt": "2026-12-23T01:44:23.000Z"
-    },
-    {
-        "id": "harry-potter-11eedc25dfb4",
-        "title": "Harry Potter",
-        "description": "",
-        "source": "https://usercontent-media-cdn-w6d2eng2ga42g9qnecxk.latencywriter-uplink.com/engine/hls2-c/01/19247/kdcvbqsdkdyz_,n,.urlset/master.m3u8?t=ME_HwIC00ziSk_mW0SjdCFMF-sJyZ7SooeZwXfHYbg0&s=1798222186&e=14400&f=96235669&node=PW1zlIw2L3NEqmgCbXSTR5Kpb3VIGLNg5A6hbZ2OXas=&i=35.145&sp=2500&asn=33363&q=n&rq=pN6r41uGe4UaULd42VgG8P7r5rprYiT81S37ShBw",
-        "manifest": "https://usercontent-media-cdn-w6d2eng2ga42g9qnecxk.latencywriter-uplink.com/engine/hls2-c/01/19247/kdcvbqsdkdyz_,n,.urlset/master.m3u8?t=ME_HwIC00ziSk_mW0SjdCFMF-sJyZ7SooeZwXfHYbg0&s=1798222186&e=14400&f=96235669&node=PW1zlIw2L3NEqmgCbXSTR5Kpb3VIGLNg5A6hbZ2OXas=&i=35.145&sp=2500&asn=33363&q=n&rq=pN6r41uGe4UaULd42VgG8P7r5rprYiT81S37ShBw",
-        "poster": "",
-        "collectionTitle": "Harry Potter",
-        "episodeLabel": "Capitulo 1",
-        "category": "series",
-        "type": "hls",
-        "createdAt": "2026-12-25T18:11:37.818Z",
-        "updatedAt": "2026-12-25T18:11:37.818Z"
     }
 ]
