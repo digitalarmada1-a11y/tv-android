@@ -1538,19 +1538,5 @@
         "type": "hls",
         "createdAt": "2026-12-25T18:11:37.818Z",
         "updatedAt": "2026-12-25T18:11:37.818Z"
-    },
-    {
-        "id": "harry-potter-2d11d17fc124",
-        "title": "Harry Potter",
-        "description": "",
-        "source": "https://usercontent-media-cdn-w6d2ynh9qlar41p8w66p.latencywriter-uplink.com/engine/hls2-c/01/19247/ba5qfheo2tfj_,n,.urlset/master.m3u8?t=NSrpEX0xrIC6qCdN-Ugo7WBwtM_Uo2NQGzO-xdf3kSs&s=1798222394&e=14400&f=96235694&node=xvtYjy0ILk4V5LhT3mdE33b10oNkUiGfr2y4y5fQ2Mo=&i=35.145&sp=2500&asn=33363&q=n&rq=pN6r41uGe4UaULd42VgG8P7r5rprYiT81S37ShBw",
-        "manifest": "https://usercontent-media-cdn-w6d2ynh9qlar41p8w66p.latencywriter-uplink.com/engine/hls2-c/01/19247/ba5qfheo2tfj_,n,.urlset/master.m3u8?t=NSrpEX0xrIC6qCdN-Ugo7WBwtM_Uo2NQGzO-xdf3kSs&s=1798222394&e=14400&f=96235694&node=xvtYjy0ILk4V5LhT3mdE33b10oNkUiGfr2y4y5fQ2Mo=&i=35.145&sp=2500&asn=33363&q=n&rq=pN6r41uGe4UaULd42VgG8P7r5rprYiT81S37ShBw",
-        "poster": "",
-        "collectionTitle": "Harry Potter",
-        "episodeLabel": "Capitulo 2",
-        "category": "series",
-        "type": "hls",
-        "createdAt": "2026-12-25T18:14:01.758Z",
-        "updatedAt": "2026-12-25T18:14:01.758Z"
     }
 ]
