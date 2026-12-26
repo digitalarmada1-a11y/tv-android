@@ -1566,5 +1566,19 @@
         "type": "dash",
         "createdAt": "2026-12-26T19:24:50.490Z",
         "updatedAt": "2026-12-26T19:24:50.490Z"
+    },
+    {
+        "id": "m-s-alla-de-la-sociedad-77cc169463db",
+        "title": "Más alla de la sociedad",
+        "description": "",
+        "source": "https://stream-3991-48-215.pkcdn.org/dash/liohonscaiikkfn2mbc7smyjhe6meaf547fuhckgaipdnjcuzfkwbt42ca/manifest.mpd",
+        "manifest": "https://stream-3991-48-215.pkcdn.org/dash/liohonscaiikkfn2mbc7smyjhe6meaf547fuhckgaipdnjcuzfkwbt42ca/manifest.mpd",
+        "poster": "",
+        "collectionTitle": "Mas alla de la sociedad",
+        "episodeLabel": "Capitulo 3",
+        "category": "series",
+        "type": "dash",
+        "createdAt": "2026-12-26T19:27:14.374Z",
+        "updatedAt": "2026-12-26T19:27:14.374Z"
     }
 ]
