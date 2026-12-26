@@ -1552,5 +1552,19 @@
         "type": "dash",
         "createdAt": "2026-12-25T23:00:58.515Z",
         "updatedAt": "2026-12-25T23:00:58.515Z"
+    },
+    {
+        "id": "m-s-alla-de-la-sociedad-e502cefecd5f",
+        "title": "Más alla de la sociedad",
+        "description": "",
+        "source": "https://stream-3638-215-22.pkcdn.org/dash/leohorsqaiikkfn2mbcpspi5enyp4eq3n4td3w2jmcpc7nume7uxj7mvc4/manifest.mpd",
+        "manifest": "https://stream-3638-215-22.pkcdn.org/dash/leohorsqaiikkfn2mbcpspi5enyp4eq3n4td3w2jmcpc7nume7uxj7mvc4/manifest.mpd",
+        "poster": "",
+        "collectionTitle": "Mas alla de la sociedad",
+        "episodeLabel": "Capitulo 2",
+        "category": "series",
+        "type": "dash",
+        "createdAt": "2026-12-26T19:24:50.490Z",
+        "updatedAt": "2026-12-26T19:24:50.490Z"
     }
 ]
