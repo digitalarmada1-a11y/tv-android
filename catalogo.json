@@ -1566,19 +1566,5 @@
         "type": "dash",
         "createdAt": "2026-12-26T19:27:14.374Z",
         "updatedAt": "2026-12-26T19:27:14.374Z"
-    },
-    {
-        "id": "navidad-en-el-nilo-e9ca76e0f1cc",
-        "title": "Navidad en el Nilo",
-        "description": "",
-        "source": "https://vd655.okcdn.ru/video.m3u8?cmd=videoPlayerCdn&expires=1798925355546&srcIp=35.145.103.105&pr=10&srcAg=CHROME_ANDROID&rjz=43&ch=1859034457&ms=178.237.23.6&type=2&sig=VPDnRXya7-Q&ct=8&urls=95.163.35.70&clientType=0&zs=43&id=2654340254374&rjr=8",
-        "manifest": "https://vd655.okcdn.ru/video.m3u8?cmd=videoPlayerCdn&expires=1798925355546&srcIp=35.145.103.105&pr=10&srcAg=CHROME_ANDROID&rjz=43&ch=1859034457&ms=178.237.23.6&type=2&sig=VPDnRXya7-Q&ct=8&urls=95.163.35.70&clientType=0&zs=43&id=2654340254374&rjr=8",
-        "poster": "https://m.media-amazon.com/images/M/MV5BNWZhOTNiZGQtNDcxNC00NDYwLWE5MmQtZjdkMmMwMDBmZjdlXkEyXkFqcGc@._V1_.jpg",
-        "collectionTitle": "",
-        "episodeLabel": "",
-        "category": "movie",
-        "type": "hls",
-        "createdAt": "2027-01-01T21:31:09.471Z",
-        "updatedAt": "2027-01-01T21:31:09.472Z"
     }
 ]
