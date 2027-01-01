@@ -1566,19 +1566,5 @@
         "type": "dash",
         "createdAt": "2026-12-26T19:27:14.374Z",
         "updatedAt": "2026-12-26T19:27:14.374Z"
-    },
-    {
-        "id": "navidad-en-el-nilo-89ebdd4fa773",
-        "title": "Navidad en el Nilo",
-        "description": "",
-        "source": "https://ok.ru/videoembed/2654340254374",
-        "manifest": "https://ok.ru/videoembed/2654340254374",
-        "poster": "https://m.media-amazon.com/images/M/MV5BNWZhOTNiZGQtNDcxNC00NDYwLWE5MmQtZjdkMmMwMDBmZjdlXkEyXkFqcGc@._V1_.jpg",
-        "collectionTitle": "",
-        "episodeLabel": "",
-        "category": "movie",
-        "type": "iframe",
-        "createdAt": "2027-01-01T21:40:37.298Z",
-        "updatedAt": "2027-01-01T21:40:37.298Z"
     }
 ]
