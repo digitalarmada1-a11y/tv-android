@@ -1566,5 +1566,19 @@
         "type": "dash",
         "createdAt": "2026-12-26T19:27:14.374Z",
         "updatedAt": "2026-12-26T19:27:14.374Z"
+    },
+    {
+        "id": "navidad-en-el-nilo-cf0b01d4cde2",
+        "title": "Navidad en el Nilo",
+        "description": "",
+        "source": "https://rumble.com/hls-vod/d6kGXGS11sY/playlist.m3u8?esp=hd&u=0&b=0",
+        "manifest": "https://rumble.com/hls-vod/d6kGXGS11sY/playlist.m3u8?esp=hd&u=0&b=0",
+        "poster": "https://m.media-amazon.com/images/M/MV5BNWZhOTNiZGQtNDcxNC00NDYwLWE5MmQtZjdkMmMwMDBmZjdlXkEyXkFqcGc@._V1_.jpg",
+        "collectionTitle": "",
+        "episodeLabel": "",
+        "category": "movie",
+        "type": "hls",
+        "createdAt": "2027-01-02T02:09:24.459Z",
+        "updatedAt": "2027-01-02T02:09:24.463Z"
     }
 ]
